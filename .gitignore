@@ -1,0 +1,4 @@
+EMIT_global_footprints.csv
+emit_inventory
+.pixi
+emit_inventory/
